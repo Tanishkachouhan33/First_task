@@ -1,0 +1,17 @@
+In this task, I worked on cleaning a raw dataset to prepare it for further analysis. The following steps were undertaken:
+
+Loaded the Dataset into a pandas DataFrame for manipulation.
+
+Handled Missing Values by identifying NaN entries and removing or imputing them where appropriate.
+
+Standardized Date Formats using pd.to_datetime() to convert inconsistent date entries into a uniform format.
+
+Removed Duplicate Records to ensure there was no redundancy in the dataset.
+
+Dropped Unnecessary Columns that were not relevant to the analysis.
+
+Renamed Columns for better readability and consistency.
+
+Ensured Data Type Consistency by converting columns to appropriate types (e.g., strings to integers or floats where needed).
+
+Filtered Invalid Entries such as negative values or improperly formatted text entries.
